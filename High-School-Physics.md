@@ -64,3 +64,12 @@ This will be re-evaluated as I learn how effective it is.
 The pupose of this is to continually practice previously covered sections.
 
 Before I start a new topic, I will create a card for it in the [projects](https://github.com/meech-ward/Learning-Projects/projects/1) section of this repo. When I have learned that topic, I will move it into 'Learned Topics' swim lane. Before starting for the day, I can look at this swim lane and practice a question from the subject at the top. If I answer a question correctly, I move it to the bottom of the lane, If I answer incorrectly, I move it to the top of the lane. Every time I answer correctly I will also check off a checkmark on the card and once I’ve checked the card 5 times, I’ll move it into another swim lane ‘mastered’ where it will no longer be reviewed.
+
+
+
+## Sections
+
+* [One Dimensional Motion](https://github.com/meech-ward/Learning-Projects/issues/1)
+* [Two Dimensional Motion](https://github.com/meech-ward/Learning-Projects/issues/2)
+* Forces and Newton's laws of motion
+* ...
