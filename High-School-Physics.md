@@ -39,7 +39,7 @@ In order to test myself and deliberatly practice the subject to get better, I wi
 
 * Khan academy occasionally has some practice questions, it's not much but it's better than nothing.
 * I purchased [Sterling Test Prep AP Physics 1 Practice Questions](https://www.amazon.com/Sterling-Test-Physics-Practice-Questions/dp/1514215608/ref=pd_sbs_14_img_2?_encoding=UTF8&psc=1&refRID=9D3G54T50ZJTKCQBDXY8) I will practice the questions from this book. 
-* [varsitytutors.com](https://www.varsitytutors.com/high_school_physics-practice-tests) has some good online quizes that I can use after each section, and exams I can use at the end of the course.
+* [varsitytutors.com](https://www.varsitytutors.com/ap_physics_1-help) has some good online quizes that I can use after each section, and exams I can use at the end of the course.
 * Question book method: while I'm taking notes, I'll capture the 'big idea' and translate that idea into questions. I can then use those questions when I'm practicing the topic later.
 
 ## Time Investment and Deadlines
